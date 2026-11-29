@@ -1,6 +1,6 @@
 # Keystone Ecosystem
 
-**Trust is Infrastructure · Attached Yet Detached**
+**Trust is Infrastructure · 
 
 Keystone is a cross-border regulatory technology, sovereign AI, and commercial infrastructure group founded by Owen Lim (Lim Chi Loon), AICB Chartered Banker. It builds autonomous compliance, tax clearance, and civic and financial intelligence systems for businesses operating across Malaysia, ASEAN, North Asia, and the United States.
 
